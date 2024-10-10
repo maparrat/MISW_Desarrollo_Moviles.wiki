@@ -22,7 +22,7 @@
 - Servicio álbumes
 - Programar el activity
 
-## Tareas HU04: 9 puntos
+## Tareas [HU04](HU04): 9 puntos
 - Diseñar UI
 - Crear xml
 - Servicio artista
