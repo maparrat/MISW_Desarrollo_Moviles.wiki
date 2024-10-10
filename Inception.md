@@ -1,13 +1,13 @@
 # Sprint 1
 ----------------------------------------
-## Tareas HU1: 8 puntos
+## Tareas HU01: 8 puntos
 - Diseñar UI
 - Crear xml
 - Crear clase álbumes
 - Servicio álbumes
 - Programar el activity
 
-## Tareas HU2: 5 puntos
+## Tareas HU02: 5 puntos
 - Diseñar UI
 - Crear xml
 - Servicio álbumes
@@ -15,20 +15,20 @@
 
 # Sprint 2
 ----------------------------------------
-## Tareas [HU3](HU3): 8 puntos
+## Tareas [HU03](HU03): 8 puntos
 - Diseñar UI
 - Crear xml
 - Crear clase artista
 - Servicio álbumes
 - Programar el activity
 
-## Tareas HU4: 9 puntos
+## Tareas HU04: 9 puntos
 - Diseñar UI
 - Crear xml
 - Servicio artista
 - Programar el activity
 
-## Tareas HU5: 5 puntos
+## Tareas HU05: 5 puntos
 - Diseñar UI
 - Crear xml
 - Crear clase coleccionista
@@ -37,20 +37,20 @@
 
 # Sprint 3
 ----------------------------------------
-## Tareas HU6: 8 puntos
+## Tareas HU06: 8 puntos
 - Diseñar UI
 - Crear xml
 - Servicio coleccionista
 - Programar el activity
 
-## Tareas HU7: 13 puntos
+## Tareas HU07: 13 puntos
 - Crear lógica permisos
 - Diseñar UI
 - Crear xml
 - Servicio POST
 - Programar el activity
 
-## Tareas HU8: 9 puntos
+## Tareas HU08: 9 puntos
 - Diseñar UI
 - Crear xml
 - Servicio PATCH
