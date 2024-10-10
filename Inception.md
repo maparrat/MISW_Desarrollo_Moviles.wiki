@@ -15,7 +15,7 @@
 
 # Sprint 2
 ----------------------------------------
-## Tareas HU3: 8 puntos
+## Tareas [HU3](HU3): 8 puntos
 - Diseñar UI
 - Crear xml
 - Crear clase artista
