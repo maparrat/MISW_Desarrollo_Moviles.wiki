@@ -55,3 +55,8 @@
 - Crear xml
 - Servicio PATCH
 - Programar el activity
+
+# Reunión Inicial de Equipo
+----------------------------------------
+## Evidencia 
+https://uniandes-my.sharepoint.com/:v:/g/personal/c_riosp_uniandes_edu_co/EXGKlCyVuzNJo7kPM63VQVYBgC_Lz_moaHwVLJHRq9q5bw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Mms3yB 
