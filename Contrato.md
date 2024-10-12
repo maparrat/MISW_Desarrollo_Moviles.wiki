@@ -1,5 +1,3 @@
-# Contrato equipo Móviles
-
 ## Integrantes
 - **Miguel Parra**: ma.parrat@uniandes.edu.co
 - **Carlos Alfredo Rios**: c.riosp@uniandes.edu.co
