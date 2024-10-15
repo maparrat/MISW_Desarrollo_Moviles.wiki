@@ -15,14 +15,14 @@
 
 # Sprint 2
 ----------------------------------------
-## Tareas [HU03](HU03): 8 puntos
+## Tareas HU03: 8 puntos
 - Diseñar UI
 - Crear xml
 - Crear clase artista
 - Servicio álbumes
 - Programar el activity
 
-## Tareas [HU04](HU04): 9 puntos
+## Tareas HU04: 9 puntos
 - Diseñar UI
 - Crear xml
 - Servicio artista
