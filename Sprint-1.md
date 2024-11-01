@@ -5,6 +5,10 @@
 - Servicio álbumes
 - Programar el activity
 
+# Diseño, diagrama de clases HU1:
+![no](https://github.com/user-attachments/assets/290eebc1-6f1b-4f25-aa36-23b320dfb40f)
+
+
 ## Tareas [HU02](HU02): 5 puntos
 - Diseñar UI
 - Crear xml
