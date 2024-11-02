@@ -69,4 +69,16 @@ Características:
 |Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Listar Album - HU1|
 |Equipo B (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Detallar Album - HU2|
 
+## Resultados
+### Test E2E - Componenetes de MainPage
+![Resultados HU1 MainPage](https://github.com/user-attachments/assets/c9b8ef4f-4557-49e3-9b6c-96275027ef39)
+### Test E2E - HU1
+![Resultados HU1 ListAlbum](https://github.com/user-attachments/assets/4c167d48-7ca7-45a7-8419-c1b2ad8b80d5)
+### Test E2E - HU2
+![image](https://github.com/user-attachments/assets/ff9c9e71-2459-4863-961c-7e06a4d885a2)
+### Test E2E - Return to MainPage
+![BackButton](https://github.com/user-attachments/assets/039a6759-9da2-4084-b64a-953f9af561e1)
+
+
+
 
