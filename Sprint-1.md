@@ -28,6 +28,7 @@
 ### Diagrama de Clases
 ![no](https://github.com/user-attachments/assets/290eebc1-6f1b-4f25-aa36-23b320dfb40f)
 ### Diagrama de Paquetes
+![image](https://github.com/user-attachments/assets/b4c795cb-0ec2-4994-ace0-ecd26d43aa8b)
 ### Diagrama de Componentes
 ![Diagrama Componentes - Vinilos vpd](https://github.com/user-attachments/assets/82d85e59-5594-4710-bd8c-1ade933bda58 )
 ## Contexto de la estrategia de pruebas
