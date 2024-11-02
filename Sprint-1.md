@@ -37,9 +37,36 @@
 - Documentar los Bugs encontrados
 ### Duración de la iteración de las pruebas:
 - Cada iteración es de 2 semanas.
-### Presupues de pruebas
-#### Recurso Humano:
-#### Recurso Computacional:
+### Presupuesto de pruebas
+#### Recurso Humano
+- 4 Estudiantes MISO de Maestria de Ing. de Sw, los cuales están capacitados para implementar diversas herramietas pruebas automatizadas.
+#### Recursos Físicos
+
+Laptops: 4 portátiles Lenovo Thinkpad X13 Ryzen 5 Pro
+Características:
+| Hardware        | Descripción     |
+|------------------------|--------------|
+| Procesador | Ryzen 5 PRO 5650U (Reloj de impulso máximo de hasta 4,2GHz, 6 núcleos lógicos y 12 subprocesos) |
+| Tipo de memoria | LPDDR4X 4266 |
+| Memoria RAM | 20 GB | 
+| Pantalla | 13,3" 60Hz | 
+| Resolución | 1920 x 1080 |
+| Almacenamiento SSD | 1 TB | 
+|Sistema Operativo | WIN 11 HOME | 
+
 ### TNT (Técnicas, Niveles y Tipos) de pruebas
+| Tipo         | Nivel     | Técnica | Objetivo |
+|------------------------|--------------|-------| -------| 
+| Funcional | Caja Negra | E2E |Ejecutar pruebas E2E para el listados de Albunes y del detalle de cada registro (Espresso – Api de automatización)|
+
+### Distribución de Esfuerzo
+- Sprint 1 - Semana 3 y 4
+
+| Responsable         | Actividad     | Horas | Descripción |
+|------------------------|--------------|-------| -------|
+|Equipo A (2 Ing) | Documentación estrategia de pruebas | 4 |Validación y documentación de la estrategia que se llevara a cabo para la semana 3 y 4|
+|Equipo B (2 Ing) | Reporte de incidencias encontradas | 2 |Se generan los reportes de los errores encontrados en las funcionalidades reconocidas (Listar, Detallar, Crear Album, etc)|
+|Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Listar Album - HU1|
+|Equipo B (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Detallar Album - HU2|
 
 
