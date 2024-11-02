@@ -1,3 +1,6 @@
+# APK - Sprint1 - Vinilos
+[app-vinilos.zip](https://github.com/user-attachments/files/17608614/app-vinilos.zip)
+
 ## Tareas [HU01](HU01): 8 puntos
 - Diseñar UI
 - Crear xml
