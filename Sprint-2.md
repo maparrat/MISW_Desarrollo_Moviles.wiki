@@ -17,3 +17,5 @@
 - Crear clase coleccionista
 - Servicio álbumes
 - Programar el activity
+## Evidencias 
+- [Semana 4](https://youtu.be/RIPE5WOi648)
