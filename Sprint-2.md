@@ -42,3 +42,65 @@ La experiencia de este primer sprint ofrece valiosas lecciones que pueden aplica
 
 El Sprint 1 fue un primer paso exitoso en la trayectoria de este proyecto. A pesar de la presión hacia el final, el equipo cumplió con todas las metas y demostró capacidad de adaptación. Con un enfoque en la distribución de tareas y la anticipación de posibles bloqueos, el equipo está en camino de mejorar su rendimiento en los próximos sprints. La colaboración y las prácticas de retroalimentación continua serán clave para mantener el éxito en los ciclos siguientes.
 
+# Estrategia de pruebas
+## Aplicación bajo pruebas
+- Nombre de Aplicación: VINILOS
+- Versión: 2.0
+- Descripción: Vinilos es una aplicación móvil diseñada para que los usuarios y coleccionistas puedan explorar y gestionar un extenso catálogo de álbumes de vinilo. La plataforma no solo promueve la exploración musical, sino que también facilita la colaboración entre los aficionados, proporcionando acceso a información detallada sobre álbumes y artistas. Además, permite la contribución de nuevos contenidos para enriquecer continuamente el catálogo disponible.
+
+## Funcionalidades CORE
+- HomePage: Es el punto de partida de la app, dispone de Botones con el acceso a Albumes, Artistas, Banda Musicales, etc. También permite seleccionar el perfil del usuario de quien consulta la App y brindar opciones adicionales según la categoría.
+- Consultar Artistas: Esta función permite a los usuarios visualizar el listado de artistas para que puedan escoger el que más le interesan.
+- Detalle de Artistas: Esta función se permite a los usuarios a visualizar información detallada del artista.
+- Consultar Coleccionistas: Permite a los usuarios visualizar el listado de coleccionistas para seleccionar el que mas les interese.
+- Detalle Coleccionistas: Permite a los usuarios visualizar la información detallada del coleccionista que mas le llamó la atención. 
+
+## Diseños Arquitectónicos
+### Diagrama de Clases
+![image](https://github.com/user-attachments/assets/b4437d17-36ed-4b95-8b9c-0644862c5781)
+### Diagrama de Paquetes
+![image](https://github.com/user-attachments/assets/679d0a38-5470-497a-b454-eb13e17c32b8)
+### Diagrama de Componentes
+![Diagrama Componentes - Vinilos vpd](https://github.com/user-attachments/assets/82d85e59-5594-4710-bd8c-1ade933bda58 )
+## Contexto de la estrategia de pruebas
+### Objetivos:
+- Ejecutar pruebas E2E por medio de la herramienta Espresso
+- Identificar fallos o defectos inesperados mediante pruebas de exploración  aleatorias (Monkeys), se busca detectar fallos o defectos inesperados en la aplicación y reportarlos.
+-Evaluar la usabilidad y navegabilidad de la aplicación para asegurar que los usuarios puedan consultar álbumes, artistas y coleccionistas de manera intuitiva y eficiente. Esto incluye identificar posibles mejoras en la interfaz de usuario de esta manera optimizar el diseño y la funcionalidad general de la aplicación.
+### Duración de la iteración de las pruebas:
+- Cada iteración es de 2 semanas.
+### Presupuesto de pruebas
+#### Recurso Humano
+- 4 Estudiantes MISO de Maestria de Ing. de Sw, los cuales están capacitados para implementar diversas herramietas pruebas automatizadas.
+#### Recursos Físicos
+
+Laptops: 4 portátiles Lenovo Thinkpad X13 Ryzen 5 Pro
+Características:
+| Hardware        | Descripción     |
+|------------------------|--------------|
+| Procesador | Ryzen 5 PRO 5650U (Reloj de impulso máximo de hasta 4,2GHz, 6 núcleos lógicos y 12 subprocesos) |
+| Tipo de memoria | LPDDR4X 4266 |
+| Memoria RAM | 20 GB | 
+| Pantalla | 13,3" 60Hz | 
+| Resolución | 1920 x 1080 |
+| Almacenamiento SSD | 1 TB | 
+|Sistema Operativo | WIN 11 HOME | 
+
+### TNT (Técnicas, Niveles y Tipos) de pruebas
+| Tipo         | Nivel     | Técnica | Objetivo |
+|------------------------|--------------|-------| -------| 
+| Funcional | Caja Negra | E2E |Ejecutar pruebas E2E para el listados de Albunes, Artistas y coleccionistas asi como su correspondiente detalle (Espresso – Api de automatización)|
+| Funcional | Caja Negra | Monkey testing | Programar y ejecutar pruebas de exploracion aleatorio de cada uno de los listados de la aplicacion para detectar fallos o defectos inesperados |
+
+### Distribución de Esfuerzo
+- Sprint 2 - Semana 5 y 6
+
+| Responsable         | Actividad     | Horas | Descripción |
+|------------------------|--------------|-------| -------|
+|Equipo A (2 Ing) | Reporte de incidencias encontradas | 2 | Se generan los reportes de los errores encontrados en las funcionalidades reconocidas (Listar, Detallar, etc)|
+|Equipo B (2 Ing) | Documentación estrategia de pruebas | 4 | Validación y documentación de la estrategia que se llevara a cabo para la semana 5 y 6|
+|Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización y Monkey| 8 |Ejecución de scripts sobre las funcionalidades HU3 y HU5|
+|Equipo B (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Detallar HU4|
+
+
+
