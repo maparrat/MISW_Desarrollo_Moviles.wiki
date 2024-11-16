@@ -140,6 +140,10 @@ La Aplicación no se ejecuta como se esperaba, unicamente muestra el titulo de l
 
 ![RAM performance Neffos x1](https://github.com/user-attachments/assets/8fab4e58-c992-406e-8fcd-073d8b6bf275)
 
+Se hace una validación del MinSDK que soporta, siendo "24" y claramente al renderizar la App no está cargando todos los componentes de "Vinlos"
+![image](https://github.com/user-attachments/assets/cde9c0d1-d18e-4ff4-9f17-38870e6ba0fd)
+
+
 
 
 
