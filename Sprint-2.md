@@ -105,8 +105,12 @@ Características:
 |Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización y Monkey| 8 |Ejecución de scripts sobre las funcionalidades HU3 y HU5|
 |Equipo B (2 Ing) | Ejecución de pruebas E2E con un API de automatización | 8 |Ejecución de scripts sobre las funcionalidades de Detallar HU4|
 
-### Resultados
+## Resultados
+### Test E2E - HU3
+![image](https://github.com/user-attachments/assets/86a35210-dbd3-4a82-9025-0d51b373758b)
+### Test E2E - HU4
 ![image](https://github.com/user-attachments/assets/fb0e9bdf-8672-4cfb-925a-ced62686027f)
+### Test E2E - HU5
 ![image](https://github.com/user-attachments/assets/1d9aad1c-b95e-4f14-8fd1-98d67d077e6d)
 
 
