@@ -42,6 +42,9 @@ La experiencia de este primer sprint ofrece valiosas lecciones que pueden aplica
 
 El Sprint 1 fue un primer paso exitoso en la trayectoria de este proyecto. A pesar de la presión hacia el final, el equipo cumplió con todas las metas y demostró capacidad de adaptación. Con un enfoque en la distribución de tareas y la anticipación de posibles bloqueos, el equipo está en camino de mejorar su rendimiento en los próximos sprints. La colaboración y las prácticas de retroalimentación continua serán clave para mantener el éxito en los ciclos siguientes.
 
+# Burndown Chart 
+![image](https://github.com/user-attachments/assets/5f3660ac-2264-4403-b956-7007b202bacb)
+
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
 - Nombre de Aplicación: VINILOS
