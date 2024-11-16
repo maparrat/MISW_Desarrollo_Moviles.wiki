@@ -127,9 +127,20 @@ Después de validar cada caso se aborda cada caso y se da solución.
 
 ## Perfilamientos
 ### Moto G20 - 4Gb Ram
+![Moto G20](https://github.com/user-attachments/assets/639e6d91-c5a8-459a-89be-0911b9cb2220)
+
 Se evidencia un uso de 31.7 Mb por parte de la App en memoría RAM, con un consumo menor del 50% de las App en ejecución, se ven las interacciones de la pantalla y el consumo que cada uno de ellos produce al consultar el listados de albunes de la API
 
 ![RAM performance Moto G20](https://github.com/user-attachments/assets/959ab6b2-1312-420c-bf5d-b08ca7521932)
+
+### Neffos X1 Lite - 2Gb Ram
+![Neffos x1](https://github.com/user-attachments/assets/910b1aec-b6a7-4c83-b540-3cfdc84382ef)
+
+La Aplicación no se ejecuta como se esperaba, unicamente muestra el titulo de la aplicación. A pesar de eso se le hace el perfilamiento a la memoría, donde se evidencia el hilo de ejecución de "vinilos" con registro de uso de bytes de 14.1 Mb
+
+![RAM performance Neffos x1](https://github.com/user-attachments/assets/8fab4e58-c992-406e-8fcd-073d8b6bf275)
+
+
 
 
 
