@@ -125,7 +125,11 @@ Después de validar cada caso se aborda cada caso y se da solución.
 
 ![lint performance3](https://github.com/user-attachments/assets/18173243-a316-457d-b496-d60f7a7dc03c)
 
+## Perfilamientos
+### Moto G20 - 4Gb Ram
+Se evidencia un uso de 31.7 Mb por parte de la App en memoría RAM, con un consumo menor del 50% de las App en ejecución, se ven las interacciones de la pantalla y el consumo que cada uno de ellos produce al consultar el listados de albunes de la API
 
+![RAM performance Moto G20](https://github.com/user-attachments/assets/959ab6b2-1312-420c-bf5d-b08ca7521932)
 
 
 
