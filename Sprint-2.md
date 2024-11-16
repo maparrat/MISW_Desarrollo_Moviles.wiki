@@ -114,5 +114,14 @@ Características:
 ### Test E2E - HU5
 ![image](https://github.com/user-attachments/assets/1d9aad1c-b95e-4f14-8fd1-98d67d077e6d)
 
+## Micro Optimizaciones
+Se ejcuta el análisis del código del proyecto y se enuentra los siguientes warnings en el Android Lint: Performance
+![lint performance2](https://github.com/user-attachments/assets/3d9921a0-f5ec-420d-9d64-d238c7d1b321)
+Después de validar cada caso se aborda cada caso y se da solución.
+
+![lint performance3](https://github.com/user-attachments/assets/18173243-a316-457d-b496-d60f7a7dc03c)
+
+
+
 
 
