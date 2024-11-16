@@ -113,6 +113,10 @@ Características:
 ![image](https://github.com/user-attachments/assets/fb0e9bdf-8672-4cfb-925a-ced62686027f)
 ### Test E2E - HU5
 ![image](https://github.com/user-attachments/assets/1d9aad1c-b95e-4f14-8fd1-98d67d077e6d)
+### Monkey
+![image](https://github.com/user-attachments/assets/a7c88a47-8060-4d95-b585-07dcf26396ad)
+![image](https://github.com/user-attachments/assets/004b3fbc-ca31-4ea8-a0d6-235c3682c550)
+
 
 ## Micro Optimizaciones
 Se ejcuta el análisis del código del proyecto y se enuentra los siguientes warnings en el Android Lint: Performance
