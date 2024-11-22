@@ -16,3 +16,6 @@
 - Crear xml
 - Servicio PATCH
 - Programar el activity
+
+## Evidencias 
+- [Semana 7](https://youtu.be/u0s09BWdQe8)
