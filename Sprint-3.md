@@ -70,13 +70,13 @@ El equipo continúa avanzando con una visión más clara y estrategias concretas
 
 CPU Usage 
 
-Recorded tasks: System Trace 
+- Recorded tasks: System Trace 
 
-Tiempo de prueba: 1”28  
+- Tiempo de prueba: 1”28  
 
-Uso minimo 0% 
+- Uso minimo 0% 
 
-Uso maximo 40% 
+- Uso maximo 40% 
 
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/5a083ce9-105f-46ce-9845-d29f186a691a">
 
@@ -84,9 +84,9 @@ Resultado: este perfilamiento nos muestra que la aplicación no tiene un uso con
 
 #### CPU Hotspots 
 
-Recorded tasks: Callstack Sample 
+- Recorded tasks: Callstack Sample 
 
-Threads 45 
+- Threads 45 
 
 - Las pilas de llamadas( Callstack Sample) son útiles para identificar puntos críticos de la CPU o secciones de código que tardan mucho en ejecutarse. Las pilas de llamadas le ayudan a comprender qué parte del código se ha ejecutado y por qué se invocó. 
 
@@ -103,6 +103,10 @@ Threads 45
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/73149cbe-d2fb-43af-83d4-23bb46da5e99">
 
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/5f930f7e-2317-4ca8-9965-2c36cfeb5266">
+
+Resultado: la métrica del Wall Clock Time nos permite ver que los hilos en ejecución no superan el 100 % esta información es relevante para crear esta aplicación más ágil rápida y responsiva, con un inicio en menos de 4 segundos.
+
+
 
 
 # Estrategia de pruebas
