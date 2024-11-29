@@ -59,7 +59,13 @@ El equipo continúa avanzando con una visión más clara y estrategias concretas
 ![image](https://github.com/user-attachments/assets/351b3f84-9025-40db-bf84-08c963e96faf)
 
 # Analisis de Desempeño
- 
+### Perfilamiento de la Aplicación
+- Nombre de Aplicación: VINILOS
+- Objetivo principal es identificar cualquier problema que pueda afectar la experiencia del usuario 
+- Para este perfilamiento se usó el panel profiler de Android Studio 
+
+
+
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
 - Nombre de Aplicación: VINILOS
