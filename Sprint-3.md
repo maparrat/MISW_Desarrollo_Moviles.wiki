@@ -64,7 +64,19 @@ El equipo continúa avanzando con una visión más clara y estrategias concretas
 - Objetivo principal es identificar cualquier problema que pueda afectar la experiencia del usuario 
 - Para este perfilamiento se usó el panel profiler de Android Studio 
 
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/44c43d03-d441-45b1-b3a8-391d145066e6">
 
+####Actividades del sistema 
+
+CPU Usage 
+
+Recorded tasks: System Trace 
+
+Tiempo de prueba: 1”28  
+
+Uso minimo 40% 
+
+Uso maximo 0% 
 
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
