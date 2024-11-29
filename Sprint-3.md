@@ -108,7 +108,7 @@ Resultado: la métrica del Wall Clock Time nos permite ver que los hilos en ejec
 
 ##### Flame chart 
 
-Los métodos o funciones idénticos que comparten la misma secuencia de llamantes cuando se recopilan, esto permite analizar que métodos o funciones consumen más tiempo
+-  Los métodos o funciones idénticos que comparten la misma secuencia de llamantes cuando se recopilan, esto permite analizar que métodos o funciones consumen más tiempo
 
 ##### Flame Char en tiempo real  
 
@@ -119,6 +119,14 @@ Los métodos o funciones idénticos que comparten la misma secuencia de llamante
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/0654ea66-3eac-4e75-a0a2-9669c6f7a0b2">
 
 Resultados: la cantidad relativa de tiempo que tarda cada método en ejecutarse es aceptable y no muestra un impedimento para el rendimiento 
+
+CPU Hotspots 
+
+- Recorded tasks: Java/kotlin method 
+
+- Threads 45 
+
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/9ff0e4ff-5d40-4758-894f-375170ba8e58">
 
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
