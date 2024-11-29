@@ -98,7 +98,11 @@ Threads 45
 
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/35feeb05-9d40-4378-bb02-84b5f7bbc296">
 
+##### Wall Clock Time (ejecución en tiempo real)
 
+<img width="719" alt="image" src="https://github.com/user-attachments/assets/73149cbe-d2fb-43af-83d4-23bb46da5e99">
+
+<img width="719" alt="image" src="https://github.com/user-attachments/assets/5f930f7e-2317-4ca8-9965-2c36cfeb5266">
 
 
 # Estrategia de pruebas
