@@ -82,6 +82,25 @@ Uso maximo 40%
 
 Resultado: este perfilamiento nos muestra que la aplicación no tiene un uso constante de la CPU además el tope máximo de uso de esta no supera ni alcanza el 50 % de CPU
 
+#### CPU Hotspots 
+
+Recorded tasks: Callstack Sample 
+
+Threads 45 
+
+- Las pilas de llamadas( Callstack Sample) son útiles para identificar puntos críticos de la CPU o secciones de código que tardan mucho en ejecutarse. Las pilas de llamadas le ayudan a comprender qué parte del código se ha ejecutado y por qué se invocó. 
+
+ ##### Datos resumidos 
+
+<img width="718" alt="image" src="https://github.com/user-attachments/assets/0d30a495-bc74-4e10-88fc-6e3492489565">
+
+#####  Tiempo del hilo 
+
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/35feeb05-9d40-4378-bb02-84b5f7bbc296">
+
+
+
+
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
 - Nombre de Aplicación: VINILOS
