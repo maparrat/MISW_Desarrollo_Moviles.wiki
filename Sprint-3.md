@@ -126,6 +126,8 @@ CPU Hotspots
 
 - Threads 45 
 
+La ejecución del código de su aplicación le permite ver la pila de llamadas y el uso de la CPU en un momento dado
+
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/9ff0e4ff-5d40-4758-894f-375170ba8e58">
 
 # Estrategia de pruebas
