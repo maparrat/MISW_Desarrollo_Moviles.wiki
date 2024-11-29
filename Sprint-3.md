@@ -126,9 +126,9 @@ Resultados: la cantidad relativa de tiempo que tarda cada método en ejecutarse 
 
 - Threads 45 
 
-La ejecución del código de la aplicación permite ver la pila de llamadas y el uso de la CPU en un momento dado
-
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/9ff0e4ff-5d40-4758-894f-375170ba8e58">
+
+La ejecución del código de la aplicación permite ver la pila de llamadas y el uso de la CPU en un momento dado
 
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/83844ce8-6946-4c86-a334-89b9ce2fa705">
 
