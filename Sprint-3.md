@@ -118,6 +118,7 @@ Los métodos o funciones idénticos que comparten la misma secuencia de llamante
 
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/0654ea66-3eac-4e75-a0a2-9669c6f7a0b2">
 
+Resultados: la cantidad relativa de tiempo que tarda cada método en ejecutarse es aceptable y no muestra un impedimento para el rendimiento 
 
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
