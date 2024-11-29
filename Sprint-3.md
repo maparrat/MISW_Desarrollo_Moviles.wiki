@@ -130,6 +130,11 @@ La ejecución del código de la aplicación permite ver la pila de llamadas y el
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/9ff0e4ff-5d40-4758-894f-375170ba8e58">
 
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/83844ce8-6946-4c86-a334-89b9ce2fa705">
+
+
+Resultados: Las secciones de código analizadas no requieren tiempos excesivos para su ejecución. 
+
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
 - Nombre de Aplicación: VINILOS
