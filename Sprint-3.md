@@ -66,7 +66,7 @@ El equipo continúa avanzando con una visión más clara y estrategias concretas
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/44c43d03-d441-45b1-b3a8-391d145066e6">
 
-####Actividades del sistema 
+#### Actividades del sistema 
 
 CPU Usage 
 
