@@ -114,6 +114,10 @@ Los métodos o funciones idénticos que comparten la misma secuencia de llamante
 
 ![image](https://github.com/user-attachments/assets/92366a0e-bb30-4669-bbe7-9cc81ce94489)
 
+##### Flame chat por hilos  
+
+<img width="719" alt="image" src="https://github.com/user-attachments/assets/0654ea66-3eac-4e75-a0a2-9669c6f7a0b2">
+
 
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
