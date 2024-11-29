@@ -106,7 +106,13 @@ Resultado: este perfilamiento nos muestra que la aplicación no tiene un uso con
 
 Resultado: la métrica del Wall Clock Time nos permite ver que los hilos en ejecución no superan el 100 % esta información es relevante para crear esta aplicación más ágil rápida y responsiva, con un inicio en menos de 4 segundos.
 
+##### Flame chart 
 
+Los métodos o funciones idénticos que comparten la misma secuencia de llamantes cuando se recopilan, esto permite analizar que métodos o funciones consumen más tiempo
+
+##### Flame Char en tiempo real  
+
+![image](https://github.com/user-attachments/assets/92366a0e-bb30-4669-bbe7-9cc81ce94489)
 
 
 # Estrategia de pruebas
