@@ -120,7 +120,7 @@ Resultado: la métrica del Wall Clock Time nos permite ver que los hilos en ejec
 
 Resultados: la cantidad relativa de tiempo que tarda cada método en ejecutarse es aceptable y no muestra un impedimento para el rendimiento 
 
-CPU Hotspots 
+##### CPU Hotspots 
 
 - Recorded tasks: Java/kotlin method 
 
