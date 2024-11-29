@@ -74,9 +74,13 @@ Recorded tasks: System Trace
 
 Tiempo de prueba: 1”28  
 
-Uso minimo 40% 
+Uso minimo 0% 
 
-Uso maximo 0% 
+Uso maximo 40% 
+
+<img width="720" alt="image" src="https://github.com/user-attachments/assets/5a083ce9-105f-46ce-9845-d29f186a691a">
+
+Resultado: este perfilamiento nos muestra que la aplicación no tiene un uso constante de la CPU además el tope máximo de uso de esta no supera ni alcanza el 50 % de CPU
 
 # Estrategia de pruebas
 ## Aplicación bajo pruebas
