@@ -206,6 +206,13 @@ Características:
 
 ## Resultados
 ### E2E
+- Se valida el funcionamiento del comportamiento de un coleccionanista en la App
+![image](https://github.com/user-attachments/assets/777a9e3d-8ea3-4385-87c2-474772e78126)
+
+- Se crean y ejecutan las pruebas de H7
+![image](https://github.com/user-attachments/assets/40973b19-0edb-40cb-8ba7-c59354c21a0b)
+
+
 ### Manuales
 ### Monkeys
 ### Accesibilidad
