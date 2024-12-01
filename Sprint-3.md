@@ -212,6 +212,9 @@ Características:
 - Se crean y ejecutan las pruebas de H7
 ![image](https://github.com/user-attachments/assets/40973b19-0edb-40cb-8ba7-c59354c21a0b)
 
+- Se crean y ejecutan las pruebas de H8
+![image](https://github.com/user-attachments/assets/05f570a0-ef5a-4252-b27a-7d0d41e031cd)
+
 
 ### Manuales
 ### Monkeys
