@@ -159,7 +159,6 @@ Resultados: Las secciones de código analizadas no requieren tiempos excesivos p
 ![Diagrama Componentes - Vinilos vpd](https://github.com/user-attachments/assets/82d85e59-5594-4710-bd8c-1ade933bda58 )
 ## Contexto de la estrategia de pruebas
 ### Objetivos:
-- Ejecutar pruebas manuales de la aplicación.
 - Ejecutar pruebas E2E por medio de la herramienta Espresso
 - Identificar fallos o defectos inesperados mediante pruebas de exploración  aleatorias (Monkeys), se busca detectar fallos o defectos inesperados en la aplicación y reportarlos.
 -Evaluar la usabilidad y navegabilidad de la aplicación para asegurar que los usuarios puedan consultar álbumes, artistas y coleccionistas de manera intuitiva y eficiente. Esto incluye identificar posibles mejoras en la interfaz de usuario de esta manera optimizar el diseño y la funcionalidad general de la aplicación.
@@ -201,7 +200,7 @@ Características:
 |------------------------|--------------|-------| -------|
 |Equipo A (2 Ing) | Reporte de incidencias encontradas | 2 | Se generan los reportes de los errores encontrados en las funcionalidades reconocidas (Listar, Detallar, etc)|
 |Equipo B (2 Ing) | Documentación estrategia de pruebas | 4 | Validación y documentación de la estrategia que se llevara a cabo para la semana 7 y 8|
-|Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización, Monkey y manuales | 8 |Ejecución de scripts sobre las funcionalidades de la palicacion.|
+|Equipo A (2 Ing) | Ejecución de pruebas E2E con un API de automatización, y Monkey. | 8 |Ejecución de scripts sobre las funcionalidades de la palicacion.|
 |Equipo B (2 Ing) | Ejecución de pruebas de accesibilidad y análisis de desempeño. | 8 |Ejecución de preubas de accesibiliadad con la aplicacion de google, activacion del talkback, android lint, asi como una análisis detallado del desempeño de la aplicacion.|
 
 ## Resultados
@@ -215,9 +214,9 @@ Características:
 - Se crean y ejecutan las pruebas de H8
 ![image](https://github.com/user-attachments/assets/05f570a0-ef5a-4252-b27a-7d0d41e031cd)
 
-
-### Manuales
 ### Monkeys
+![image](https://github.com/user-attachments/assets/a7c88a47-8060-4d95-b585-07dcf26396ad)
+![image](https://github.com/user-attachments/assets/004b3fbc-ca31-4ea8-a0d6-235c3682c550)
 ### Accesibilidad
 Para llevar acabo las pruebas de accesibilidad, se realizaron por medio de la aplicacion de google "Accesibility", asi como la activacion del talkback del dispositivo movil y se usó "lint" proveniente del android studio.
 - Accesibility: 
